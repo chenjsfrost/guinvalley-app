@@ -5,15 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#bfe6ff">
   <title>GuinValley</title>
-  <script type="module" crossorigin src="./assets/index-a3uj--tA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bi4W3m9-.css">
+  <script type="module" crossorigin src="./assets/index-CZBo_EH2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUR981Fa.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="hud">
-    <div class="pill" title="Icicles"><span class="icicle"></span><span id="icicles">0</span></div>
+    <div class="pill" id="iciclePill" title="Icicles"><span class="icicle"></span><span id="icicles">0</span></div>
   </div>
   <div id="hint">Drag anywhere or use WASD / arrow keys to walk</div>
   <div id="stick"><div id="knob"></div></div>
+  <div id="toast"></div>
+
+  <button id="buildBtn" class="fab" title="Build (B)">Build</button>
+
+  <div id="shop" class="hidden">
+    <div class="sheet-head">
+      <strong>Build</strong>
+      <span class="spacer"></span>
+      <button id="removeTool" class="btn ghost">Remove a building</button>
+      <button id="shopClose" class="btn ghost" aria-label="Close">✕</button>
+    </div>
+    <div id="cards"></div>
+  </div>
+
+  <div id="bar" class="hidden">
+    <span id="barLabel"></span>
+    <button id="rotateBtn" class="btn ghost" title="Rotate (R)">Rotate</button>
+    <button id="actBtn" class="btn primary" title="Space">Place</button>
+    <button id="doneBtn" class="btn ghost" title="Esc">Done</button>
+  </div>
+
 </body>
 </html>
