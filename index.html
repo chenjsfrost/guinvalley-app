@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#bfe6ff">
   <title>GuinValley</title>
-  <script type="module" crossorigin src="./assets/index-93JOgnBA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DulPnWA2.css">
+  <script type="module" crossorigin src="./assets/index-9Pyt4_zR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Mt12kNJ-.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="hud">
     <div class="pill" id="iciclePill" title="Icicles"><span class="icicle"></span><span id="icicles">0</span></div>
+    <div class="pill small" title="Fish for feeding">Fish <span id="fishCount">0</span></div>
     <div class="pill small" title="Your penguins">Penguins <span id="penguinCount">0</span></div>
     <div class="pill small" id="placeName">Homeland</div>
   </div>
@@ -58,6 +59,13 @@
       <button id="tameLeave" class="btn ghost">Leave</button>
       <button id="tameOffer" class="btn primary" title="Space">Offer snack</button>
     </div>
+  </div>
+
+  <div id="fishPanel" class="hidden">
+    <strong id="fishStatus"></strong>
+    <span class="spacer"></span>
+    <button id="fishStop" class="btn ghost" title="Esc">Stop</button>
+    <button id="fishReel" class="btn primary" title="Space">Reel in</button>
   </div>
 
   <div id="fade"></div>
