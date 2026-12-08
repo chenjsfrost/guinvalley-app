@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#bfe6ff">
   <title>GuinValley</title>
-  <script type="module" crossorigin src="./assets/index-CjRLK9Oh.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BLx3aGZA.css">
+  <script type="module" crossorigin src="./assets/index-BGI3Kt7C.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B5JWjyrF.css">
 </head>
 <body>
   <canvas id="game"></canvas>
@@ -29,12 +29,14 @@
 
   <div id="shop" class="sheet hidden">
     <div class="sheet-head">
-      <strong>Build</strong>
+      <button id="tabBuild" class="btn tab on">Buildings</button>
+      <button id="tabTools" class="btn tab">Tools</button>
       <span class="spacer"></span>
-      <button id="removeTool" class="btn ghost">Remove a building</button>
+      <button id="removeTool" class="btn ghost">Remove</button>
       <button id="shopClose" class="btn ghost" aria-label="Close">✕</button>
     </div>
     <div id="cards" class="cards"></div>
+    <div id="toolCards" class="cards hidden"></div>
   </div>
 
   <div id="map" class="sheet hidden">
