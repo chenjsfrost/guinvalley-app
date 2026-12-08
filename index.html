@@ -5,28 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#bfe6ff">
   <title>GuinValley</title>
-  <script type="module" crossorigin src="./assets/index-CZBo_EH2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BUR981Fa.css">
+  <script type="module" crossorigin src="./assets/index-93JOgnBA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DulPnWA2.css">
 </head>
 <body>
   <canvas id="game"></canvas>
   <div id="hud">
     <div class="pill" id="iciclePill" title="Icicles"><span class="icicle"></span><span id="icicles">0</span></div>
+    <div class="pill small" title="Your penguins">Penguins <span id="penguinCount">0</span></div>
+    <div class="pill small" id="placeName">Homeland</div>
   </div>
   <div id="hint">Drag anywhere or use WASD / arrow keys to walk</div>
   <div id="stick"><div id="knob"></div></div>
   <div id="toast"></div>
 
+  <button id="actionBtn" class="hidden" title="E or Space"></button>
   <button id="buildBtn" class="fab" title="Build (B)">Build</button>
 
-  <div id="shop" class="hidden">
+  <div id="shop" class="sheet hidden">
     <div class="sheet-head">
       <strong>Build</strong>
       <span class="spacer"></span>
       <button id="removeTool" class="btn ghost">Remove a building</button>
       <button id="shopClose" class="btn ghost" aria-label="Close">✕</button>
     </div>
-    <div id="cards"></div>
+    <div id="cards" class="cards"></div>
+  </div>
+
+  <div id="map" class="sheet hidden">
+    <div class="sheet-head">
+      <strong>Where to?</strong>
+      <span class="spacer"></span>
+      <button id="mapClose" class="btn ghost" aria-label="Close">✕</button>
+    </div>
+    <div id="mapCards" class="cards"></div>
   </div>
 
   <div id="bar" class="hidden">
@@ -36,5 +48,18 @@
     <button id="doneBtn" class="btn ghost" title="Esc">Done</button>
   </div>
 
+  <div id="tame" class="hidden">
+    <div class="tame-head"><strong id="tameTitle"></strong><span id="tameHearts"></span></div>
+    <div class="tame-help">Offer a snack while the marker is in the green zone.</div>
+    <div id="tameTrack"><div id="tameZone"></div><div id="tameMarker"></div></div>
+    <div class="tame-foot">
+      <span id="tameTries"></span>
+      <span class="spacer"></span>
+      <button id="tameLeave" class="btn ghost">Leave</button>
+      <button id="tameOffer" class="btn primary" title="Space">Offer snack</button>
+    </div>
+  </div>
+
+  <div id="fade"></div>
 </body>
 </html>
